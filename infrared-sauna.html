@@ -239,6 +239,12 @@ footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0
   html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
   *{scroll-behavior:auto !important}
 }
+/* ===== FAQ ===== */
+.faqrow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.faq{padding:26px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper-2)}
+.faq h4{font-size:17.5px;margin-bottom:9px}
+.faq p{font-size:15px;color:var(--body);margin:0}
+@media (max-width:640px){.faqrow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -428,6 +434,22 @@ footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0
 </section>
 
 <!-- FOUNDING CTA BAND (reused from homepage, themed) -->
+<!-- FAQ -->
+<section class="section band-alt" id="faq">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px;margin-bottom:34px">
+      <div class="eyebrow">Good to know</div>
+      <h2 class="h-sec" style="margin-top:16px">Common questions.</h2>
+    </div>
+    <div class="faqrow">
+      <div class="faq reveal"><h4>How is this different from a regular sauna?</h4><p>A traditional sauna heats the air until the air heats you. Infrared warms your body directly, so you get a deeper sweat at a lower, more comfortable temperature.</p></div>
+      <div class="faq reveal"><h4>How hot does it get, and is it comfortable?</h4><p>Far more comfortable than a conventional sauna. Because the heat reaches you rather than the air, the room stays breathable while you still work up a real sweat.</p></div>
+      <div class="faq reveal"><h4>How often should I use it?</h4><p>Two to four sessions a week is a common rhythm. Like the rest of the studio, the sauna does more as a regular habit than as an occasional visit.</p></div>
+      <div class="faq reveal"><h4>Can I pair it with cryotherapy?</h4><p>Yes. Sauna and cryo work well back to back, in either order, depending on whether you want to finish warm or finish sharp.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="section founding">
   <div class="wrap">
     <div class="reveal">

@@ -239,6 +239,12 @@ footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0
   html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
   *{scroll-behavior:auto !important}
 }
+/* ===== FAQ ===== */
+.faqrow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.faq{padding:26px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper-2)}
+.faq h4{font-size:17.5px;margin-bottom:9px}
+.faq p{font-size:15px;color:var(--body);margin:0}
+@media (max-width:640px){.faqrow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -428,6 +434,22 @@ footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0
 </section>
 
 <!-- FOUNDING CTA BAND (reused from homepage, themed) -->
+<!-- FAQ -->
+<section class="section band-alt" id="faq">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px;margin-bottom:34px">
+      <div class="eyebrow">Good to know</div>
+      <h2 class="h-sec" style="margin-top:16px">Common questions.</h2>
+    </div>
+    <div class="faqrow">
+      <div class="faq reveal"><h4>Is it like a tanning bed?</h4><p>No. Red light therapy uses red and near-infrared wavelengths with no UV at all, so it carries none of the risk of a tanning bed. It is one of the gentlest things on the menu.</p></div>
+      <div class="faq reveal"><h4>Does it hurt, or is there any downtime?</h4><p>Neither. A session is warm and quiet, asks nothing of you while it runs, and you walk out ready for the rest of your day.</p></div>
+      <div class="faq reveal"><h4>How often should I use it?</h4><p>Red light is best understood as a habit rather than a one-time fix. Regular sessions, a few times a week, are where people tend to notice the difference.</p></div>
+      <div class="faq reveal"><h4>Can I combine it with other services?</h4><p>Yes, and most people do. It pairs easily with cryotherapy or the sauna, since it adds no heat and no recovery time of its own.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="section founding">
   <div class="wrap">
     <div class="reveal">

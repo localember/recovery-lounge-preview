@@ -242,6 +242,12 @@ footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0
   html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
   *{scroll-behavior:auto !important}
 }
+/* ===== FAQ ===== */
+.faqrow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.faq{padding:26px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper-2)}
+.faq h4{font-size:17.5px;margin-bottom:9px}
+.faq p{font-size:15px;color:var(--body);margin:0}
+@media (max-width:640px){.faqrow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -430,6 +436,22 @@ footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0
 </section>
 
 <!-- FOUNDING CTA BAND (reused from homepage, themed) -->
+<!-- FAQ -->
+<section class="section band-alt" id="faq">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px;margin-bottom:34px">
+      <div class="eyebrow">Good to know</div>
+      <h2 class="h-sec" style="margin-top:16px">Common questions.</h2>
+    </div>
+    <div class="faqrow">
+      <div class="faq reveal"><h4>How cold does it get, and is it safe?</h4><p>The air in the chamber drops well below anything you would feel outside, but a session lasts only about three minutes and your skin never touches ice or water. It is dry cold, and it is short by design.</p></div>
+      <div class="faq reveal"><h4>What does a session feel like?</h4><p>Cold and bracing for the first minute, then oddly energizing. Most people step out feeling sharp and loose, and that lift tends to carry into the rest of the day.</p></div>
+      <div class="faq reveal"><h4>How often should I go?</h4><p>Cryotherapy rewards consistency. Two to four sessions a week is where regular members find their rhythm, though even once a week has its place after a hard training day.</p></div>
+      <div class="faq reveal"><h4>Do I need to be an athlete?</h4><p>Not at all. Athletes use it to recover between sessions, but so do people who carry a full day of stress and want a fast, reliable reset.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="section founding">
   <div class="wrap">
     <div class="reveal">
