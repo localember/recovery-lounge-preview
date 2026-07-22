@@ -1,1 +1,545 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta http-equiv="refresh" content="0; url=services/red-light-therapy/"><link rel="canonical" href="services/red-light-therapy/"><title>The Recovery Lounge</title><p><a href="services/red-light-therapy/">Continue to the Red Light Therapy page</a></p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow"/>
+<title>Red Light Therapy in Summerville, SC | The Recovery Lounge</title>
+<meta name="description" content="Red light therapy at The Recovery Lounge in Summerville, SC. Full body red and near-infrared light in about twenty minutes, no UV. What it is, what it may support, and who it is for. Founding members now enrolling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  /* JS-only hidden state before paint, with a 2s fail-safe reveal. */
+  document.documentElement.classList.add('js');
+  setTimeout(function(){
+    if(!document.documentElement.classList.contains('revealed')){
+      var n=document.querySelectorAll('.reveal');
+      for(var i=0;i<n.length;i++){ n[i].classList.add('in'); }
+    }
+  },2000);
+</script>
+<style>
+/* ============================================================
+   THE RECOVERY LOUNGE - Infrared Sauna (internal page)
+   LIGHT THEME. Warm paper background, brand HEAT amber accent,
+   COLD blue as the secondary. Same family as the dark homepage:
+   Cinzel + Inter, same conversion button, same founding band.
+   Self-contained: no external libraries.
+   ============================================================ */
+:root{
+  /* light surfaces */
+  --paper:#F6F2EC; --paper-2:#FFFFFF; --paper-3:#EFE8DE; --paper-warm:#FBF5EC;
+  /* ink */
+  --ink:#141A22; --ink-2:#28303B; --body:#3E4550; --muted:#77808C;
+  /* brand accents (from the homepage tokens) */
+  --heat:#E28639; --heat-bright:#F67635; --heat-ink:#B4531A;
+  --cold:#3E85E1; --cold-bright:#63A8E9; --cold-ink:#2660AE;
+  --line:rgba(20,26,34,.10); --line-2:rgba(20,26,34,.16);
+  --r:14px; --r-lg:22px; --maxw:1180px;
+  --display:"Cinzel",Georgia,serif; --font:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper); color:var(--body); font-family:var(--font);
+  font-size:17.5px; line-height:1.7; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--display);font-weight:600;color:var(--ink);line-height:1.12;letter-spacing:.01em}
+p{max-width:66ch}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{
+  font-family:var(--font);font-size:12.5px;font-weight:700;letter-spacing:.30em;
+  text-transform:uppercase;color:var(--heat-ink);display:inline-flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--heat),var(--heat-bright))}
+.eyebrow.cold{color:var(--cold-ink)}
+.eyebrow.cold::before{background:linear-gradient(90deg,var(--cold),var(--cold-bright))}
+.section{padding:92px 0;position:relative}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;font-family:var(--font);font-weight:600;
+  font-size:15px;letter-spacing:.02em;padding:16px 30px;border-radius:999px;cursor:pointer;
+  border:1px solid transparent;white-space:nowrap;transition:transform .25s ease, box-shadow .25s ease;
+}
+.btn-primary{
+  background:linear-gradient(120deg,var(--cold) 0%, var(--cold-bright) 100%);
+  color:#04101F;box-shadow:0 12px 30px -10px rgba(62,133,225,.6);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 44px -10px rgba(62,133,225,.7)}
+.btn-ghost{border-color:var(--line-2);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--heat);color:var(--heat-ink);transform:translateY(-2px)}
+
+/* reveals */
+html.js .reveal{opacity:0;transform:translateY(22px)}
+html.js .reveal.in{opacity:1;transform:none}
+.reveal{transition:opacity .7s ease, transform .7s ease}
+
+/* ===== announcement bar (dark, matches homepage) ===== */
+.topbar{
+  background:linear-gradient(90deg, rgba(62,133,225,.20), rgba(226,134,57,.20)), #06090F;
+  border-bottom:1px solid rgba(140,170,210,.14);font-size:13px;letter-spacing:.03em;
+  text-align:center;padding:9px 16px;color:#C9D2DC;
+}
+.topbar b{color:#fff;font-weight:700}
+.topbar .dot{color:#6B7686;margin:0 10px}
+
+/* ===== header (dark, matches homepage; sits above the light body) ===== */
+header{
+  position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  background:rgba(4,7,13,.80);border-bottom:1px solid rgba(140,170,210,.14);transition:background .3s ease;
+}
+header.scrolled{background:rgba(4,7,13,.94)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand .emblem{width:34px;height:34px;flex:none;filter:drop-shadow(0 0 8px rgba(62,133,225,.4))}
+.brand .wm{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:.15em;color:#EAF1FB;line-height:1}
+.brand .wm small{display:block;font-family:var(--font);font-size:9px;letter-spacing:.40em;color:#9BA6B3;font-weight:600;margin-top:3px}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{font-size:14px;font-weight:500;color:#C9D2DC;letter-spacing:.02em;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--cold-bright)}
+.nav-right{display:flex;align-items:center;gap:18px}
+.nav-phone{font-size:14px;font-weight:600;color:#fff;white-space:nowrap}
+.nav-phone span{color:#6B7686;font-weight:500;margin-right:6px}
+.menu-btn{display:none;background:none;border:1px solid rgba(140,170,210,.22);border-radius:10px;width:44px;height:44px;color:#EAF1FB;font-size:20px;cursor:pointer}
+
+/* ===== breadcrumb ===== */
+.crumb{padding:22px 0 0}
+.crumb a,.crumb span{font-size:13px;letter-spacing:.04em;color:var(--muted)}
+.crumb a:hover{color:var(--heat-ink)}
+.crumb .sep{margin:0 9px;color:var(--line-2)}
+.crumb .here{color:var(--ink-2);font-weight:600}
+
+/* ===== hero ===== */
+.hero{padding:44px 0 78px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+.hero-copy h1{font-size:clamp(40px,6vw,64px);margin:18px 0 20px}
+.hero-copy .sub{font-size:20px;color:var(--ink-2);max-width:34ch;margin-bottom:14px}
+.hero-copy .micro{font-size:15px;color:var(--muted);max-width:46ch;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-media{position:relative}
+.hero-media .frame{
+  position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;
+  box-shadow:0 40px 80px -30px rgba(20,26,34,.4);border:1px solid var(--line);
+}
+.hero-media .frame img{width:100%;height:100%;object-fit:cover}
+.hero-media .glow{position:absolute;inset:-14% -10% auto auto;width:70%;height:70%;border-radius:50%;
+  background:radial-gradient(circle,var(--heat) 0%,transparent 65%);filter:blur(70px);opacity:.35;z-index:-1}
+.hero-media .stat{
+  position:absolute;left:-22px;bottom:30px;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:16px;padding:16px 22px;box-shadow:0 24px 50px -24px rgba(20,26,34,.45);
+}
+.hero-media .stat b{display:block;font-family:var(--display);font-size:30px;color:var(--ink);line-height:1}
+.hero-media .stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--heat-ink);font-weight:700}
+
+/* ===== prose blocks ===== */
+.lede{font-size:22px;line-height:1.6;color:var(--ink-2);max-width:60ch}
+.h-sec{font-size:clamp(28px,4vw,40px);margin-bottom:22px;max-width:20ch}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.two.rev{grid-template-columns:1.1fr .9fr}
+.band-alt{background:var(--paper-3)}
+.band-warm{background:linear-gradient(180deg,var(--paper-warm),var(--paper))}
+.body-lg p{font-size:18.5px;margin-bottom:18px}
+.body-lg p:last-child{margin-bottom:0}
+
+/* ===== mechanism steps ===== */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:14px}
+.step{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;position:relative}
+.step .n{font-family:var(--display);font-size:15px;font-weight:700;color:var(--heat-ink);letter-spacing:.1em}
+.step h4{font-size:19px;margin:14px 0 10px}
+.step p{font-size:15.5px;color:var(--body);margin:0}
+.step::after{content:"";position:absolute;left:0;top:0;height:100%;width:3px;border-radius:3px 0 0 3px;background:linear-gradient(180deg,var(--heat),var(--heat-bright))}
+
+/* ===== benefits ===== */
+.ben-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.ben{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.ben:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(20,26,34,.4);border-color:var(--line-2)}
+.ben .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;
+  background:linear-gradient(135deg,rgba(226,134,57,.16),rgba(246,118,53,.10));color:var(--heat-ink);margin-bottom:18px}
+.ben h4{font-size:19px;margin-bottom:10px}
+.ben p{font-size:15.5px;color:var(--body);margin:0}
+
+/* ===== equipment: full-bleed photo + glassmorphism card ===== */
+.equip{position:relative;overflow:hidden}
+.equip .bg{position:absolute;inset:0;z-index:0}
+.equip .bg img{width:100%;height:100%;object-fit:cover}
+.equip .bg::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg, rgba(4,7,13,.90) 0%, rgba(9,13,20,.72) 46%, rgba(4,7,13,.60) 100%)}
+.equip .inner{position:relative;z-index:2;padding:112px 0}
+.equip .glass{
+  max-width:640px;background:rgba(12,17,26,.42);
+  backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);
+  border:1px solid rgba(200,215,235,.18);border-radius:var(--r-lg);padding:46px 46px;
+  box-shadow:0 44px 100px -46px rgba(0,0,0,.75);
+}
+.equip .glass .eyebrow{color:var(--heat-bright)}
+.equip .glass .eyebrow::before{background:linear-gradient(90deg,var(--heat),var(--heat-bright))}
+.equip .glass h2{color:#EAF1FB}
+.equip .glass p{color:#C9D2DC}
+.equip .qrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.equip .qcard{background:rgba(255,255,255,.06);border:1px solid rgba(200,215,235,.16);border-radius:12px;padding:16px 16px}
+.equip .qcard .k{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--heat-bright);font-weight:700;margin-bottom:6px}
+.equip .qcard p{font-size:13.5px;color:#B7C2CE;margin:0;line-height:1.5}
+
+/* ===== pair / how-often strip ===== */
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px}
+.strip .cell{padding:30px 32px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--paper-2)}
+.strip .cell h4{font-size:20px;margin-bottom:10px}
+.strip .cell p{font-size:16px;color:var(--body);margin:0}
+
+/* ===== founding CTA band (reused, themed) ===== */
+.founding{background:linear-gradient(120deg,#0B1018 0%, #13161E 60%, #1A2536 100%);color:#C9D2DC;border-radius:0}
+.founding .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.founding h2{color:#EAF1FB;font-size:clamp(30px,4vw,44px);margin:16px 0 18px}
+.founding .lead{color:#9BA6B3;font-size:17px;max-width:48ch;margin-bottom:26px}
+.founding .eyebrow{color:var(--heat-bright)}
+.founding .eyebrow::before{background:linear-gradient(90deg,var(--heat),var(--heat-bright))}
+.f-card{background:rgba(255,255,255,.03);border:1px solid rgba(140,170,210,.20);border-radius:var(--r-lg);padding:36px 34px;position:relative}
+.f-card .ribbon{position:absolute;top:-13px;left:34px;background:linear-gradient(120deg,var(--heat),var(--heat-bright));color:#1a0c02;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+.f-card .price{font-family:var(--display);font-size:56px;color:#EAF1FB;line-height:1}
+.f-card .price small{font-size:18px;color:#9BA6B3;font-weight:400}
+.f-card .price-note{color:var(--cold-bright);font-size:14px;letter-spacing:.06em;margin:6px 0 22px}
+.f-card ul{list-style:none;display:flex;flex-direction:column;gap:13px;margin-bottom:26px}
+.f-card li{display:flex;gap:11px;font-size:15px;color:#C9D2DC}
+.f-card .ck{color:var(--cold-bright);font-weight:700}
+
+/* ===== footer ===== */
+footer{background:var(--paper-3);border-top:1px solid var(--line);padding:64px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:40px}
+.foot-brand .wm{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.14em;color:var(--ink);margin-bottom:14px}
+.foot-brand p{font-size:14.5px;color:var(--muted);max-width:40ch}
+.foot-col h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:16px;font-family:var(--font);font-weight:700}
+.foot-col a,.foot-col p{display:block;font-size:14.5px;color:var(--muted);margin-bottom:10px}
+.foot-col a:hover{color:var(--heat-ink)}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.foot-bottom a:hover{color:var(--heat-ink)}
+
+/* ===== responsive ===== */
+@media (max-width:940px){
+  .hero .wrap,.two,.two.rev,.founding .wrap{grid-template-columns:1fr;gap:40px}
+  .hero-media{order:-1;max-width:440px}
+  .steps,.ben-grid{grid-template-columns:1fr 1fr}
+  .equip .glass{max-width:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:rgba(4,7,13,.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(140,170,210,.14);padding:8px 0}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:15px 28px;width:100%;border-bottom:1px solid rgba(140,170,210,.10)}
+  .nav-phone{display:none}
+  .menu-btn{display:grid;place-items:center}
+}
+@media (max-width:640px){
+  .section{padding:66px 0}
+  .steps,.ben-grid,.strip,.foot-grid,.equip .qrow{grid-template-columns:1fr}
+  .equip .glass{padding:34px 26px}
+  .equip .inner{padding:76px 0}
+  .hero-media .stat{left:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+  *{scroll-behavior:auto !important}
+}
+/* ===== FAQ ===== */
+.faqrow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.faq{padding:26px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper-2)}
+.faq h4{font-size:17.5px;margin-bottom:9px}
+.faq p{font-size:15px;color:var(--body);margin:0}
+@media (max-width:640px){.faqrow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="topbar">
+  <b>Founding Members now enrolling</b><span class="dot">◆</span>
+  Lock in <b>$99/mo unlimited</b> before the doors open<span class="dot">◆</span>
+  Opening <b>Fall 2026</b>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="index.html" class="brand" aria-label="The Recovery Lounge home">
+      <img class="emblem" src="assets/branding/logo-emblem-nav.png" alt="The Recovery Lounge emblem" width="34" height="34">
+      <div class="wm">RECOVERY LOUNGE<small>SUMMERVILLE · SC</small></div>
+    </a>
+    <nav class="nav-links">
+      <a href="services-hub.html" class="active">Services</a>
+      <a href="membership.html">Membership</a>
+      <a href="index.html#pillars">The Experience</a>
+      <a href="index.html#founding">Founding Offer</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="nav-phone"><span>Call</span>(843) 494-3700</div>
+      <a href="index.html#contact" class="btn btn-primary" style="padding:12px 22px;font-size:14px">Become a Founding Member</a>
+      <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- BREADCRUMB -->
+<div class="wrap crumb">
+  <a href="index.html">Home</a><span class="sep">/</span>
+  <a href="services-hub.html">Services</a><span class="sep">/</span>
+  <span class="here">Red Light Therapy</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow reveal">Regenerate</div>
+      <h1 class="reveal">Red Light Therapy</h1>
+      <p class="sub reveal">Light your cells respond to, in about twenty minutes.</p>
+      <p class="micro reveal">Full body red and near-infrared light at wavelengths your body knows how to use. No UV, very low heat, nothing to recover from. It is the least demanding thing on the menu, which is exactly why it is so easy to stay consistent with.</p>
+      <div class="hero-cta reveal">
+        <a href="index.html#contact" class="btn btn-primary">Become a Founding Member</a>
+        <a href="#benefits" class="btn btn-ghost">See what it may support</a>
+      </div>
+    </div>
+    <!-- PLACEHOLDER PHOTO: red-light.jpg is a stock red-light image standing in until open.
+         Make and model not supplied; swap for an in-studio shot at open. -->
+    <div class="hero-media reveal">
+      <div class="glow"></div>
+      <div class="frame"><img src="assets/services/red-light.jpg" alt="Red light therapy session at The Recovery Lounge"></div>
+      <div class="stat"><b>20 min</b><span>Full body, no UV</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IT IS -->
+<section class="section band-warm">
+  <div class="wrap two">
+    <div class="reveal">
+      <div class="eyebrow">What it is</div>
+      <h2 class="h-sec" style="margin-top:16px">Not a tanning bed. Almost the opposite.</h2>
+    </div>
+    <div class="body-lg reveal">
+      <p>Red light therapy uses red and near-infrared light at the specific wavelengths your cells respond to. There is no UV involved, which means none of the risk people associate with a tanning bed. You are not being burned or browned. You are simply being exposed to light your body knows how to use, for about twenty minutes, over your whole body at once.</p>
+      <p>It is also the least demanding thing here. The heat is very low, there is nothing to recover from afterward, and you can walk straight out and on with your day. That ease is the point. The recovery habits that actually work are the ones you keep coming back to, and red light is one of the simplest to keep.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT HAPPENS IN YOUR BODY -->
+<section class="section">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px">
+      <div class="eyebrow cold">What happens in your body</div>
+      <h2 class="h-sec" style="margin-top:16px">Three things, in order.</h2>
+      <p class="lede">Red and near-infrared light is absorbed by your cells, and research suggests that is associated with supporting how they produce energy and recover. Here is the sequence.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="n">01</div>
+        <h4>The light reaches your cells</h4>
+        <p>Red and near-infrared light passes into the skin, where it is absorbed by the cells rather than reflected off the surface. There is no UV in the mix, so none of the risk that comes with a tanning bed.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">02</div>
+        <h4>Your cells respond</h4>
+        <p>Research suggests this absorbed light is associated with supporting cellular energy production, the everyday process your body relies on to repair tissue and recover from effort.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">03</div>
+        <h4>It adds up over time</h4>
+        <p>The effect is gentle by design, not dramatic in any single session. Done consistently, it is associated with supporting your body's own recovery, which is why the habit matters more than any one visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section band-alt" id="benefits">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px">
+      <div class="eyebrow">Why people use it</div>
+      <h2 class="h-sec" style="margin-top:16px">What a regular red light habit may support.</h2>
+      <p class="lede">None of this arrives dramatically in one visit. Like every recovery tool here, red light rewards consistency more than intensity.</p>
+    </div>
+    <div class="ben-grid">
+      <div class="ben reveal">
+        <div class="ic">✦</div>
+        <h4>Skin health and appearance</h4>
+        <p>Red and near-infrared light is absorbed by the cells in your skin, and research suggests it is associated with supporting the skin's natural repair processes. It is often the first place regular users say they notice a difference.</p>
+      </div>
+      <div class="ben reveal">
+        <div class="ic">◐</div>
+        <h4>Muscle recovery and soreness</h4>
+        <p>After a hard session, red and near-infrared light is associated with supporting the body's recovery and easing the soreness that follows. A short session sits easily on top of the rest of your routine.</p>
+      </div>
+      <div class="ben reveal">
+        <div class="ic">≋</div>
+        <h4>Cellular energy</h4>
+        <p>The light is absorbed by your cells, and research suggests it is associated with supporting cellular energy production, the underlying process your body uses to repair and recover day to day.</p>
+      </div>
+      <div class="ben reveal">
+        <div class="ic">☾</div>
+        <h4>Recovery that builds with consistency</h4>
+        <p>Red light is not a one-time event. Research suggests the benefits are associated with regular use, so a few short sessions a week is where people tend to find the payoff, not a single dramatic visit.</p>
+      </div>
+      <div class="ben reveal">
+        <div class="ic">◇</div>
+        <h4>Gentle, with no downtime</h4>
+        <p>A session asks almost nothing of you. There is no UV, very low heat, and nothing to recover from afterward, which is why it stacks so easily with cryotherapy or the sauna on the same visit.</p>
+      </div>
+      <div class="ben reveal">
+        <div class="ic">♥</div>
+        <h4>Something you do, not something you feel once</h4>
+        <p>Red light is quiet by nature. It is a repeatable habit rather than a big single sensation, and that is exactly what makes it one of the easiest recovery tools here to stay consistent with.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY THE LIGHT MATTERS: full-bleed equipment photo + glass card -->
+<!-- PLACEHOLDER PHOTO: red-light.jpg is a stock red-light image standing in until open. As a
+     darkened background it reads as ambient red light, not a specific device. Swap at open. -->
+<section class="equip">
+  <div class="bg"><img src="assets/services/red-light.jpg" alt="Red light therapy at The Recovery Lounge"></div>
+  <div class="wrap inner">
+    <div class="glass reveal">
+      <div class="eyebrow">Why the light matters</div>
+      <h2 class="h-sec" style="margin-top:16px;max-width:22ch">The light is doing the work, so the light has to be right.</h2>
+      <p>Not all red light is the same, and the difference is in the details. What makes a session effective is clinically studied wavelengths in the red and near-infrared range, enough coverage to reach the whole body at once rather than one spot at a time, and a delivery that stays gentle, with no UV and very low heat. That is the standard the studio is built around, so every session you book is set up to do the work properly.</p>
+      <div class="qrow">
+        <div class="qcard"><div class="k">Red + near-infrared</div><p>The wavelengths the research has focused on most.</p></div>
+        <div class="qcard"><div class="k">Full-body coverage</div><p>The whole body at once, not one area at a time.</p></div>
+        <div class="qcard"><div class="k">No UV, low heat</div><p>None of the risk of a tanning bed, and nothing to recover from.</p></div>
+      </div>
+      <!-- ASK-CLIENT: red-light make/model not supplied; do not name a device or form factor. -->
+    </div>
+  </div>
+</section>
+
+<!-- PAIRING + FREQUENCY -->
+<section class="section band-warm">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px;margin-bottom:34px">
+      <div class="eyebrow cold">How to use it</div>
+      <h2 class="h-sec" style="margin-top:16px">Built to fit into a real week.</h2>
+    </div>
+    <div class="strip">
+      <div class="cell reveal">
+        <h4>Stack it with cryo or the sauna</h4>
+        <p>Because a red light session is so low effort, it slots neatly alongside your other recovery on the same visit. Many people pair it with cryotherapy or the sauna and let one easy habit carry the next.</p>
+      </div>
+      <div class="cell reveal">
+        <h4>A few times a week</h4>
+        <p>That is where regular users find their rhythm. A session runs about twenty minutes, and with a founding membership you can come as often as you like for one flat rate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDING CTA BAND (reused from homepage, themed) -->
+<!-- FAQ -->
+<section class="section band-alt" id="faq">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px;margin-bottom:34px">
+      <div class="eyebrow">Good to know</div>
+      <h2 class="h-sec" style="margin-top:16px">Common questions.</h2>
+    </div>
+    <div class="faqrow">
+      <div class="faq reveal"><h4>Is it like a tanning bed?</h4><p>No. Red light therapy uses red and near-infrared wavelengths with no UV at all, so it carries none of the risk of a tanning bed. It is one of the gentlest things on the menu.</p></div>
+      <div class="faq reveal"><h4>Does it hurt, or is there any downtime?</h4><p>Neither. A session is warm and quiet, asks nothing of you while it runs, and you walk out ready for the rest of your day.</p></div>
+      <div class="faq reveal"><h4>How often should I use it?</h4><p>Red light is best understood as a habit rather than a one-time fix. Regular sessions, a few times a week, are where people tend to notice the difference.</p></div>
+      <div class="faq reveal"><h4>Can I combine it with other services?</h4><p>Yes, and most people do. It pairs easily with cryotherapy or the sauna, since it adds no heat and no recovery time of its own.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section founding">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Be a part of something extraordinary</div>
+      <h2>Lock in red light,<br>and everything else.</h2>
+      <p class="lead">Founding members get unlimited access to every therapy under one roof at the founding rate, held for as long as they stay a member. Limited founding spots, then the rate goes up.</p>
+      <a href="index.html#contact" class="btn btn-primary">Claim your founding spot</a>
+    </div>
+    <div class="f-card reveal">
+      <span class="ribbon">Founding Member</span>
+      <div class="price">$99<small>/month</small></div>
+      <div class="price-note">Unlimited wellness · founding rate</div>
+      <ul>
+        <li><span class="ck">✓</span> Unlimited visits, all therapies</li>
+        <li><span class="ck">✓</span> Cryotherapy, red light, sauna, compression &amp; massage</li>
+        <li><span class="ck">✓</span> Rate locked for the life of your membership</li>
+        <li><span class="ck">✓</span> Priority booking + VIP launch invite</li>
+      </ul>
+      <a href="index.html#contact" class="btn btn-primary" style="width:100%;justify-content:center">Become a Founding Member</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="wm">THE RECOVERY LOUNGE</div>
+        <p>Summerville's premier recovery and wellness studio. Cryotherapy, red light, infrared sauna, compression, and massage. Recover smarter. Perform better. Live stronger.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Studio</h4>
+        <a href="services-hub.html">Services</a>
+        <a href="membership.html">Membership</a>
+        <a href="index.html#founding">Founding Offer</a>
+        <a href="index.html#about">About</a>
+      </div>
+      <div class="foot-col">
+        <h4>Visit</h4>
+        <p>460 Old Trolley Rd, Unit A<br>Summerville, SC 29483</p>
+        <p>Opening Fall 2026</p>
+        <p>Hours posted at open</p>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:8434943700">(843) 494-3700</a>
+        <a href="mailto:info@RecoveryLounge-SC.com">info@RecoveryLounge-SC.com</a>
+        <a href="https://instagram.com/Recovery.Lounge_Summerville" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 The Recovery Lounge · Summerville, SC. All rights reserved.</div>
+      <div><a href="index.html">Back to home ↑</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- MOTION (self-contained; one block → one WPCodeBox snippet) -->
+<script>
+(function(){
+  var docEl = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reveals = [].slice.call(document.querySelectorAll('.reveal'));
+
+  // reveal anything already in view on load (hero + breadcrumb region)
+  var vh = window.innerHeight || 800;
+  reveals.forEach(function(el){
+    if(el.getBoundingClientRect().top < vh * 0.9){ el.classList.add('in'); }
+  });
+
+  if(reduce || !('IntersectionObserver' in window)){
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin:'0px 0px -8% 0px', threshold:.08 });
+    reveals.forEach(function(el){ if(!el.classList.contains('in')){ io.observe(el); } });
+  }
+
+  docEl.classList.add('revealed');
+
+  var header = document.getElementById('header');
+  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 40); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive:true });
+})();
+</script>
+</body>
+</html>
